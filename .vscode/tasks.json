@@ -1,0 +1,49 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "serve my-workspace (debug 9330)",
+      "type": "shell",
+      "command": "npx nx serve my-workspace",
+      "options": {
+        "env": {
+          "NODE_OPTIONS": "--inspect=9330"
+        }
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated"
+      }
+    },
+    {
+      "label": "serve worker (debug 9331)",
+      "type": "shell",
+      "command": "npx nx serve worker",
+      "options": {
+        "env": {
+          "NODE_OPTIONS": "--inspect=9331"
+        }
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated"
+      }
+    },
+    {
+      "label": "serve both apps (debug)",
+      "dependsOn": [
+        "serve my-workspace (debug 9330)",
+        "serve worker (debug 9331)"
+      ],
+      "dependsOrder": "parallel",
+      "problemMatcher": []
+    },
+    {
+      "label": "build worker",
+      "type": "shell",
+      "command": "npx nx run worker:build"
+    }
+  ]
+}
