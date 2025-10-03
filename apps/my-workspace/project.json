@@ -54,7 +54,9 @@
       },
       "configurations": {
         "development": {
-          "buildTarget": "my-workspace:build:development"
+          "buildTarget": "my-workspace:build:development",
+          "inspect": "inspect",
+          "port": 9230
         },
         "production": {
           "buildTarget": "my-workspace:build:production"
