@@ -18,6 +18,13 @@
         "${workspaceFolder}/apps/my-workspace/dist/**/*.(m|c|)js",
         "!**/node_modules/**"
       ]
+    },
+    {
+      "type": "node",
+      "request": "launch",
+      "name": "Launch Program", 
+      "program": "${workspaceFolder}/apps/my-workspace/src/main.ts",
+      "outFiles": ["${workspaceFolder}/out/**/*.js"]
     }
   ]
 }
